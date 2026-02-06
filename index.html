@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio de Sesión - Spa Relax</title>
+  <link rel="stylesheet" href="estilospa.css">
+</head>
+<body>
+  <header>
+    <h1>Bienvenido a Spa Lavanda</h1>
+  </header>
+
+  <section id="login">
+    <h2>Inicio de Sesión</h2>
+    <form id="loginForm">
+      <input type="text" id="usuario" placeholder="Usuario" required>
+      <input type="password" id="contrasena" placeholder="Contraseña" required>
+      <button type="submit">Ingresar</button>
+    </form>
+    <p id="mensaje" style="color:red;"></p>
+  </section>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e){
+      e.preventDefault(); // evita que recargue la página
+      const usuario = document.getElementById("usuario").value;
+      const contrasena = document.getElementById("contrasena").value;
+
+      if(usuario === "1234" && contrasena === "1234"){
+        window.location.href = "generales.html"; // redirige si es correcto
+      } else {
+        document.getElementById("mensaje").textContent = "Usuario o contraseña incorrectos";
+      }
+    });
+  </script>
+</body>
+</html>

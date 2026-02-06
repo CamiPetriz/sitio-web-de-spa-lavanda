@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #fdf6e3; /* crema */
+  text-align: center;
+}
+
+header {
+  background: #a2d2ff; /* azul relajante */
+  color: #6d6875;
+  padding: 30px;
+}
+
+form {
+  margin-top: 40px;
+  display: inline-block;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 220px;
+  border: 1px solid #cdb4db;
+  border-radius: 8px;
+}
+
+button {
+  background: #cdb4db;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background: #a2d2ff;
+}
